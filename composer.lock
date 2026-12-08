@@ -10480,16 +10480,16 @@
         },
         {
             "name": "psalm/phar",
-            "version": "7.23.0",
+            "version": "7.28.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/psalm/phar.git",
-                "reference": "c94f3a80a265b2234b779011be7099e0996c372f"
+                "reference": "7fb8bdff5d870eacb8452f249d2af524d6bf0b85"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/psalm/phar/zipball/c94f3a80a265b2234b779011be7099e0996c372f",
-                "reference": "c94f3a80a265b2234b779011be7099e0996c372f",
+                "url": "https://api.github.com/repos/psalm/phar/zipball/7fb8bdff5d870eacb8452f249d2af524d6bf0b85",
+                "reference": "7fb8bdff5d870eacb8452f249d2af524d6bf0b85",
                 "shasum": ""
             },
             "require": {
@@ -10509,9 +10509,9 @@
             "description": "Composer-based Psalm Phar",
             "support": {
                 "issues": "https://github.com/psalm/phar/issues",
-                "source": "https://github.com/psalm/phar/tree/7.23.0"
+                "source": "https://github.com/psalm/phar/tree/7.28.0"
             },
-            "time": "2026-11-28T01:31:33+00:00"
+            "time": "2026-12-05T00:48:48+00:00"
         },
         {
             "name": "react/cache",
